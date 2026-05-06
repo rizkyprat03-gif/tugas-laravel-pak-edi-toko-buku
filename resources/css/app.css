@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* Custom styles */
+@layer components {
+    /* Button styles */
+    .btn-primary {
+        @apply bg-indigo-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-indigo-700 transition-colors disabled:opacity-60 disabled:cursor-not-allowed;
+    }
+
+    .btn-secondary {
+        @apply border border-gray-300 px-4 py-2 rounded-lg font-medium hover:bg-gray-50 transition-colors;
+    }
+
+    .btn-danger {
+        @apply bg-red-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-red-700 transition-colors;
+    }
+
+    /* Form input styles */
+    .form-input {
+        @apply mt-1 w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500;
+    }
+
+    .form-input.is-error {
+        @apply border-red-400 bg-red-50;
+    }
+
+    /* Card styles */
+    .card {
+        @apply bg-white rounded-xl shadow p-6;
+    }
+
+    /* Table styles */
+    .table-responsive {
+        @apply w-full text-sm;
+    }
+
+    .table-header {
+        @apply bg-gray-50 text-left font-semibold;
+    }
+
+    .table-row {
+        @apply border-b hover:bg-gray-50 transition-colors;
+    }
+}
